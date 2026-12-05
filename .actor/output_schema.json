@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Domain DNS Lookup & Trust Risk Checker",
+  "description": "Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

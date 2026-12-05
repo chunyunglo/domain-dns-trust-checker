@@ -1,0 +1,229 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "domain": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "domain",
+        "example": "Example.COM"
+      },
+      "normalizedDomain": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "normalizedDomain",
+        "example": "example.com"
+      },
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "dnsChecked": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "dnsChecked",
+        "example": false
+      },
+      "aRecords": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "aRecords",
+        "example": []
+      },
+      "aaaaRecords": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "aaaaRecords",
+        "example": []
+      },
+      "mxRecords": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "mxRecords",
+        "example": []
+      },
+      "nsRecords": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "nsRecords",
+        "example": []
+      },
+      "hasSpf": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "hasSpf",
+        "example": null
+      },
+      "hasDmarc": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "hasDmarc",
+        "example": null
+      },
+      "dmarcPolicy": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "dmarcPolicy",
+        "example": null
+      },
+      "hasCaa": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "hasCaa",
+        "example": null
+      },
+      "riskScore": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "riskScore",
+        "example": 0
+      },
+      "riskLevel": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "riskLevel",
+        "example": "low"
+      },
+      "riskSignals": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "riskSignals",
+        "example": []
+      },
+      "summary": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "summary",
+        "example": "Low risk (0/100): no risk signals found"
+      },
+      "error": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "error",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "domain",
+          "normalizedDomain",
+          "status",
+          "dnsChecked",
+          "aRecords",
+          "aaaaRecords",
+          "mxRecords",
+          "nsRecords",
+          "hasSpf",
+          "hasDmarc",
+          "dmarcPolicy",
+          "hasCaa",
+          "riskScore",
+          "riskLevel",
+          "riskSignals",
+          "summary",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "domain"
+          },
+          "normalizedDomain": {
+            "label": "normalizedDomain"
+          },
+          "status": {
+            "label": "status"
+          },
+          "dnsChecked": {
+            "label": "dnsChecked"
+          },
+          "aRecords": {
+            "label": "aRecords"
+          },
+          "aaaaRecords": {
+            "label": "aaaaRecords"
+          },
+          "mxRecords": {
+            "label": "mxRecords"
+          },
+          "nsRecords": {
+            "label": "nsRecords"
+          },
+          "hasSpf": {
+            "label": "hasSpf"
+          },
+          "hasDmarc": {
+            "label": "hasDmarc"
+          },
+          "dmarcPolicy": {
+            "label": "dmarcPolicy"
+          },
+          "hasCaa": {
+            "label": "hasCaa"
+          },
+          "riskScore": {
+            "label": "riskScore"
+          },
+          "riskLevel": {
+            "label": "riskLevel"
+          },
+          "riskSignals": {
+            "label": "riskSignals"
+          },
+          "summary": {
+            "label": "summary"
+          },
+          "error": {
+            "label": "error"
+          }
+        }
+      }
+    }
+  }
+}
