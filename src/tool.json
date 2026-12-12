@@ -1,0 +1,28 @@
+{
+  "name": "domain-dns-trust-checker",
+  "description": "Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains and get a transparent 0-100 risk score with named reasons. Built for AI agents and automation.",
+  "pricing": {
+    "event": "lookup",
+    "title": "Domain batch checked",
+    "usd": 0.005
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "domains": {
+        "title": "Domains",
+        "type": "array",
+        "description": "List of 1 to 25 domain names or URLs, for example example.com or https://www.example.com/page. Scheme, path and port are stripped. IP addresses, email addresses and single-label names are reported as invalid_input. Internationalized names (IDN) are accepted."
+      },
+      "checkDns": {
+        "title": "Run live DNS lookups",
+        "type": "boolean",
+        "default": true,
+        "description": "If true (default), query DNS for A, AAAA, MX, NS, TXT, CAA and DMARC records. If false, only offline checks run (syntax, punycode, mixed scripts, TLD, name shape)."
+      }
+    },
+    "required": [
+      "domains"
+    ]
+  }
+}
